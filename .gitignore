@@ -1,0 +1,23 @@
+node_modules/
+.expo/
+dist/
+*.tsbuildinfo
+
+# Android
+android/app/build/
+android/.gradle/
+android/build/
+android/app/src/main/assets/
+local.properties
+
+# iOS
+ios/Pods/
+ios/build/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+*.swp

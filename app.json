@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Meal Rotation",
+    "slug": "meal-rotation",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#f4f3ee"
+    },
+    "android": {
+      "package": "com.joelmann.mealrotation",
+      "adaptiveIcon": {
+        "backgroundColor": "#35694a"
+      }
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.joelmann.mealrotation"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
